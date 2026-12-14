@@ -2,65 +2,86 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/skmdsadiq1607/skmdsadiq1607/main/assets/header.svg" width="100%" alt="Sadiq" />
 
-  <p>
-    <b>Build. Deploy. Learn.</b>
-    <br/>
-    Student Developer · India
-    <br/><br/>
-    <a href="https://dotjs.site">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://github.com/skmdsadiq1607">GitHub</a>
-  </p>
+  <h3>Build. Deploy. Learn.</h3>
+  <p>Student Developer · India</p>
+
+  <a href="https://dotjs.site">Portfolio</a> ·
+  <a href="https://github.com/skmdsadiq1607">GitHub</a>
 </div>
 
 ---
 
-### A little about me
+## About Me
 
-I'm a student developer who enjoys turning concepts into working software.
+I'm a student developer passionate about software development and building things that solve real problems.
 
-Currently exploring web development, problem-solving, AI and cloud technologies — learning something new with every project.
+- Learning through hands-on development.
+- Interested in full-stack development, AI and cloud computing.
+- Practising Data Structures and Algorithms.
+- Always exploring new technologies and improving my skills.
 
-### What I'm working on
+## Technical Skills
 
-- Strengthening Data Structures & Algorithms.
-- Building and deploying web applications.
-- Exploring AI integration and AWS.
-- Learning by experimenting and building.
+**Programming Languages**
 
-### Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,js" />
+</p>
 
-| Area | Technologies |
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+**Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws" />
+</p>
+
+## Currently Exploring
+
+- Data Structures & Algorithms
+- AWS and Cloud Computing
+- Artificial Intelligence
+- Full-stack application development
+
+## Featured Projects
+
+| Project | Description |
 |---|---|
-| Languages | C · Python · JavaScript |
-| Frontend | HTML · CSS · React |
-| Backend | Node.js · Express.js |
-| Database | MongoDB |
-| Tools | Git · GitHub · VS Code |
-| Cloud | AWS |
+| [ResumeMitra](https://github.com/skmdsadiq1607/ResumeMitra) | AI-assisted resume analysis and creation |
+| [KrushiMitra](https://github.com/skmdsadiq1607/KrushiMitraProject) | Crop disease detection |
+| [RastaSaathi](https://github.com/skmdsadiq1607/RastaSaathiProject) | Emergency response system |
 
-### Selected work
+## GitHub Contributions
 
-**01 — ResumeMitra**
+<div align="center">
+  <img src="https://raw.githubusercontent.com/skmdsadiq1607/skmdsadiq1607/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</div>
 
-AI-assisted resume analysis and creation.
+## Connect With Me
 
-[View project ↗](https://github.com/skmdsadiq1607/ResumeMitra)
-
-**02 — KrushiMitra**
-
-A project focused on crop disease detection.
-
-[View project ↗](https://github.com/skmdsadiq1607/KrushiMitraProject)
-
-**03 — RastaSaathi**
-
-An emergency response system.
-
-[View project ↗](https://github.com/skmdsadiq1607/RastaSaathiProject)
+<div align="center">
+  <a href="https://dotjs.site">Portfolio</a> ·
+  <a href="https://github.com/skmdsadiq1607">GitHub</a>
+</div>
 
 ---
 
 <div align="center">
-  <p><b>Always learning. Always building.</b></p>
-  <sub>© 2026 Sadiq</sub>
+  <sub>Learning, building and getting better every day.</sub>
 </div>
