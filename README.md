@@ -1,108 +1,105 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:102A43,50:1565C0,100:087E8B&text=SADIQ&fontSize=64&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%7C%20IT%20UNDERGRADUATE&descSize=15&descAlignY=67" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:101B3F,50:2457C5,100:00B8D9&text=SADIQ&fontSize=76&fontColor=FFFFFF&fontAlignY=43&desc=CODE.%20CREATE.%20INNOVATE.&descSize=17&descAlignY=68&animation=fadeIn" />
 
 <br/>
 
-**Full-Stack Development · Artificial Intelligence · Cloud Computing**
+### Full-Stack Developer | AI Enthusiast
+
+Building applications. Exploring technology. Solving problems.
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Turning+ideas+into+applications.;Building+with+the+MERN+stack.;Exploring+AI+and+cloud+technologies." />
 
 <br/>
 
 <a href="https://github.com/skmdsadiq1607">
-<img src="https://img.shields.io/badge/GitHub-Profile-1565C0?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Anurag_University-IT-087E8B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Graduation-2028-6C63FF?style=flat-square"/>
 
 </div>
 
 ---
-
-## About
-
-B.Tech Information Technology student at **Anurag University**, focused on full-stack development and AI-driven applications.
-
-Interested in building practical software, exploring cloud technologies and improving problem-solving skills.
-
-- **CGPA:** 9.15
-- **Location:** Hyderabad, India
-- **Currently exploring:** DSA, AWS and AI applications
-
----
-
-## Technical Skills
 
 <div align="center">
 
-| Category | Technologies |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=c,java,python,js&theme=light" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,tailwind&theme=light" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=light" /> |
-| **Tools & Cloud** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws&theme=light" /> |
+## TECH STACK
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" />
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws&theme=dark" />
 
 </div>
 
-**Fundamentals:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · REST APIs
-
 ---
 
-## Selected Projects
+## SELECTED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### RastaSaathi
+### 01 / RastaSaathi
 
-<sub><b>AI · Emergency Response</b></sub>
+**AI-powered emergency response**
 
-Emergency response platform connecting accident victims with nearby hospitals and emergency services.
+Connecting accident victims with nearby hospitals and emergency services.
 
-**Stack:** React · Node.js · Express · MongoDB · Google Maps · Gemini AI · Twilio
+`React` `Node.js` `MongoDB` `Gemini AI`
 
-[View Repository →](https://github.com/skmdsadiq1607/RastaSaathiProject)
+[↗ Repository](https://github.com/skmdsadiq1607/RastaSaathiProject)
 
 </td>
 <td width="50%" valign="top">
 
-### ResumeMitra
+### 02 / ResumeMitra
 
-<sub><b>AI · Resume Analysis</b></sub>
+**AI-powered resume analyzer**
 
-AI-powered ATS resume analyzer with resume scoring, keyword matching and optimization.
+ATS scoring, keyword matching and AI-based resume optimization.
 
-**Stack:** React · Node.js · Express · MongoDB · Groq API · JWT
+`React` `Node.js` `MongoDB` `Groq API`
 
-[View Repository →](https://github.com/skmdsadiq1607/ResumeMitra)
+[↗ Repository](https://github.com/skmdsadiq1607/ResumeMitra)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### KrushiMitra
+### 03 / KrushiMitra
 
-<sub><b>AI · Smart Agriculture</b></sub>
+**AI-powered smart agriculture**
 
-Smart farming platform providing crop disease detection, weather insights and agricultural recommendations.
+Crop disease detection, weather insights and farming recommendations.
 
-**Stack:** React · Node.js · Express · MongoDB · Gemini AI
+`React` `Node.js` `MongoDB` `Gemini AI`
 
-[View Repository →](https://github.com/skmdsadiq1607/KrushiMitraProject)
+[↗ Repository](https://github.com/skmdsadiq1607/KrushiMitraProject)
 
 </td>
 <td width="50%" valign="top">
 
-### Areas of Interest
+### CURRENTLY EXPLORING
 
-- Full-Stack Engineering
+- Data Structures & Algorithms
+- Advanced Full-Stack Development
 - Artificial Intelligence
-- Cloud Computing
-- Problem Solving
-- Software Engineering
+- AWS & Cloud Computing
 
 </td>
 </tr>
@@ -110,62 +107,23 @@ Smart farming platform providing crop disease detection, weather insights and ag
 
 ---
 
-## Experience
-
-| Position | Organization |
-|---|---|
-| MERN Stack Development Intern | Suntek Corp Solutions |
-| Java Programming Intern | DecodeLabs |
-| Tech Lead | AWS Student Builders Group, Anurag University |
-| Vice President | CSI IT, Anurag University |
-| Vice President | Python Club, Anurag University |
-| Marketing Strategist | CSI SB Chapter, Anurag University |
-
----
-
-## Achievements & Activities
-
-- **Flipkart GRiD 8.0** — Shortlisted for Round 2 assessment.
-- **AHCSSC'26** — Presented RastaSaathi at the Project Expo.
-- **AgentX Hackathon** — Smart City Management AI agents.
-- **Data Dynamo 2.0** — Developed KrushiMitra.
-- Participated in 11 Days of Code, CodeSprint 2025, DevWars and LogicFest.
-- Contributed to 10+ technical events and student initiatives.
-
----
-
-## Certifications
-
-- Programming in Java — NPTEL, IIT Kharagpur (**Elite + Silver, 82%**)
-- Software Project Management — NPTEL, IIT Kharagpur (**Elite**)
-- Java Foundation — Infosys Springboard
-- MongoDB Basics for Students — MongoDB
-- OOPs in Java — Great Learning
-- Web Development & Version Control — LetsUpgrade
-
----
-
-## GitHub Statistics
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=skmdsadiq1607&show_icons=true&hide_border=true&bg_color=F1F6FB&title_color=1565C0&text_color=334155&icon_color=087E8B&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skmdsadiq1607&layout=compact&hide_border=true&bg_color=F1F6FB&title_color=1565C0&text_color=334155" />
+## GITHUB ACTIVITY
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=skmdsadiq1607&show_icons=true&hide_border=true&bg_color=101B3F&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skmdsadiq1607&layout=compact&hide_border=true&bg_color=101B3F&title_color=38BDF8&text_color=CBD5E1" />
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=skmdsadiq1607&hide_border=true&background=F1F6FB&ring=1565C0&fire=E68A36&currStreakLabel=1565C0&sideLabels=087E8B&dates=64748B&currStreakNum=102A43&sideNums=102A43" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=skmdsadiq1607&bg_color=101B3F&color=CBD5E1&line=38BDF8&point=A78BFA&area=true&hide_border=true" />
 
-</div>
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/skmdsadiq1607/skmdsadiq1607/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
-<div align="center">
+<br/><br/>
 
-**Let's build something meaningful.**
-
-<a href="https://github.com/skmdsadiq1607">
-<img src="https://img.shields.io/badge/Explore_My_GitHub-1565C0?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00B8D9,50:2457C5,100:101B3F" width="100%" />
 
 </div>
