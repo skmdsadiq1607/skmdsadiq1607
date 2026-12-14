@@ -1,71 +1,66 @@
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/skmdsadiq1607/skmdsadiq1607/main/assets/header.svg" width="100%" alt="Sadiq" />
-</div>
 
-<div align="center">
-
-### Build. Deploy. Learn.
-
-Student Developer · India
-
-[Portfolio](https://dotjs.site) · [GitHub](https://github.com/skmdsadiq1607)
-
+  <p>
+    <b>Build. Deploy. Learn.</b>
+    <br/>
+    Student Developer · India
+    <br/><br/>
+    <a href="https://dotjs.site">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://github.com/skmdsadiq1607">GitHub</a>
+  </p>
 </div>
 
 ---
 
-## About
+### A little about me
 
-I'm a student developer interested in software development, problem-solving and building useful things with technology.
+I'm a student developer who enjoys turning concepts into working software.
 
-I learn by experimenting, building projects and exploring how things work.
+Currently exploring web development, problem-solving, AI and cloud technologies — learning something new with every project.
 
-## Currently
+### What I'm working on
 
-- Learning Data Structures and Algorithms.
-- Building web applications.
-- Exploring Artificial Intelligence and Cloud Computing.
-- Improving my development skills through hands-on projects.
+- Strengthening Data Structures & Algorithms.
+- Building and deploying web applications.
+- Exploring AI integration and AWS.
+- Learning by experimenting and building.
 
-## Technologies
+### Technologies
 
-**Languages**
+| Area | Technologies |
+|---|---|
+| Languages | C · Python · JavaScript |
+| Frontend | HTML · CSS · React |
+| Backend | Node.js · Express.js |
+| Database | MongoDB |
+| Tools | Git · GitHub · VS Code |
+| Cloud | AWS |
 
-C · Python · JavaScript
+### Selected work
 
-**Frontend**
+**01 — ResumeMitra**
 
-HTML · CSS · React
+AI-assisted resume analysis and creation.
 
-**Backend**
+[View project ↗](https://github.com/skmdsadiq1607/ResumeMitra)
 
-Node.js · Express.js
+**02 — KrushiMitra**
 
-**Database**
+A project focused on crop disease detection.
 
-MongoDB
+[View project ↗](https://github.com/skmdsadiq1607/KrushiMitraProject)
 
-**Tools & Cloud**
+**03 — RastaSaathi**
 
-Git · GitHub · VS Code · AWS
+An emergency response system.
 
-## Projects
-
-| Project | Description |
-|:--|:--|
-| [ResumeMitra](https://github.com/skmdsadiq1607/ResumeMitra) | AI-assisted resume analysis and creation |
-| [KrushiMitra](https://github.com/skmdsadiq1607/KrushiMitraProject) | Crop disease detection |
-| [RastaSaathi](https://github.com/skmdsadiq1607/RastaSaathiProject) | Emergency response system |
-
-## Connect
-
-- Portfolio: https://dotjs.site
-- GitHub: https://github.com/skmdsadiq1607
+[View project ↗](https://github.com/skmdsadiq1607/RastaSaathiProject)
 
 ---
 
 <div align="center">
-
-*Building something better, one commit at a time.*
-
+  <p><b>Always learning. Always building.</b></p>
+  <sub>© 2026 Sadiq</sub>
 </div>
