@@ -1,7 +1,6 @@
-
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:101B3F,50:2457C5,100:00B8D9&text=SADIQ&fontSize=76&fontColor=FFFFFF&fontAlignY=43&desc=CODE.%20CREATE.%20INNOVATE.&descSize=17&descAlignY=68&animation=fadeIn" />
+  <img src="./assets/sadiq-wordmark.svg" width="100%" alt="Shaik Kemple Mohammed Sadiq" />
+</div>
 
 <br/>
 
