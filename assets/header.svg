@@ -1,7 +1,18 @@
-<div align="center">
-  <img
-    src="https://github.com/skmdsadiq1607/skmdsadiq1607/blob/main/assets/header.svg?raw=true"
-    width="100%"
-    alt="Sadiq — Build. Deploy. Learn."
-  />
-</div>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+
+  <rect width="1200" height="280" fill="#000000"></rect>
+
+  <text x="70" y="65" fill="#888888" font-size="14" font-family="Arial, sans-serif" letter-spacing="2">
+    STUDENT DEVELOPER · INDIA
+  </text>
+
+  <text x="66" y="165" fill="#ffffff" font-size="76" font-weight="600" letter-spacing="-3" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Arial, sans-serif">
+    Sadiq.
+  </text>
+
+  <text x="70" y="215" fill="#aaaaaa" font-size="23" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Arial, sans-serif">
+    Build. Deploy. Learn.
+  </text>
+
+</svg>
